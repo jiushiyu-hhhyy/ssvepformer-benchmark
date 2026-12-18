@@ -1,0 +1,12 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset (Benchmark, Wang et al. 2017) — too large for GitHub; download separately (see README)
+data/raw/
+data/*.mat.7z
+data/*.npy
+data/*.mat
+!data/Freq_Phase.mat

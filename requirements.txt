@@ -1,0 +1,7 @@
+# Python 3.12.13 (Apple M4, macOS 26.6.2; training on the PyTorch MPS backend)
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+torch==2.15.0
+# only used to unpack the raw S*.mat.7z archives
+py7zr==1.1.4

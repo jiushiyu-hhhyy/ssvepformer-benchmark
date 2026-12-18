@@ -1,0 +1,37 @@
+S01 clean CCA 0.429 FBCCA 0.625
+S02 clean CCA 0.617 FBCCA 0.838
+S03 clean CCA 0.808 FBCCA 0.967
+S04 clean CCA 0.879 FBCCA 0.875
+S05 clean CCA 0.600 FBCCA 0.850
+S06 clean CCA 0.458 FBCCA 0.617
+S07 clean CCA 0.412 FBCCA 0.654
+S08 clean CCA 0.229 FBCCA 0.383
+S09 clean CCA 0.438 FBCCA 0.658
+S10 clean CCA 0.500 FBCCA 0.692
+S11 clean CCA 0.138 FBCCA 0.179
+S12 clean CCA 0.783 FBCCA 0.842
+S13 clean CCA 0.425 FBCCA 0.546
+S14 clean CCA 0.692 FBCCA 0.783
+S15 clean CCA 0.379 FBCCA 0.487
+S16 clean CCA 0.129 FBCCA 0.317
+S17 clean CCA 0.354 FBCCA 0.433
+S18 clean CCA 0.458 FBCCA 0.671
+S19 clean CCA 0.113 FBCCA 0.167
+S20 clean CCA 0.396 FBCCA 0.633
+S21 clean CCA 0.267 FBCCA 0.358
+S22 clean CCA 0.646 FBCCA 0.912
+S23 clean CCA 0.517 FBCCA 0.850
+S24 clean CCA 0.600 FBCCA 0.746
+S25 clean CCA 0.754 FBCCA 0.738
+S26 clean CCA 0.833 FBCCA 0.812
+S27 clean CCA 0.629 FBCCA 0.800
+S28 clean CCA 0.525 FBCCA 0.767
+S29 clean CCA 0.133 FBCCA 0.342
+S30 clean CCA 0.500 FBCCA 0.608
+S31 clean CCA 0.700 FBCCA 0.892
+S32 clean CCA 0.825 FBCCA 0.871
+S33 clean CCA 0.204 FBCCA 0.275
+S34 clean CCA 0.717 FBCCA 0.754
+S35 clean CCA 0.454 FBCCA 0.438
+cca {'clean': np.float64(0.5012), 'snr10': np.float64(0.4223), 'snr5': np.float64(0.3604), 'snr0': np.float64(0.2949), 'snr-5': np.float64(0.2299), 'snr-10': np.float64(0.1487), 'drift0.5': np.float64(0.5029), 'drift1': np.float64(0.4995), 'drift2': np.float64(0.5), 'drift4': np.float64(0.4981), 'drop1': np.float64(0.4832), 'drop2': np.float64(0.4626), 'drop3': np.float64(0.4445)}
+fbcca {'clean': np.float64(0.6394), 'snr10': np.float64(0.4687), 'snr5': np.float64(0.3479), 'snr0': np.float64(0.2269), 'snr-5': np.float64(0.1277), 'snr-10': np.float64(0.0596), 'drift0.5': np.float64(0.6394), 'drift1': np.float64(0.6394), 'drift2': np.float64(0.6395), 'drift4': np.float64(0.6395), 'drop1': np.float64(0.6252), 'drop2': np.float64(0.6008), 'drop3': np.float64(0.5675)}
